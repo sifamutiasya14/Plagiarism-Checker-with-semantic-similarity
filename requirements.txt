@@ -1,0 +1,15 @@
+Flask
+Werkzeug
+numpy
+scikit-learn
+nltk
+pandas
+scipy
+sentence-transformers
+transformers
+torch
+PyPDF2
+python-docx
+joblib
+python-dotenv
+gunicorn
